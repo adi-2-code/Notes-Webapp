@@ -1,4 +1,5 @@
 import { useState } from "react";
+import './App.css' 
 
 function Home() {
   const [notes, setNotes] = useState([]);
@@ -12,7 +13,7 @@ function Home() {
 
   return (
     <div>
-      <h1>Notes App</h1>
+      <h1>NOTES APP</h1>
 
       <input
         type="text"
@@ -20,6 +21,8 @@ function Home() {
         value={text}
         onChange={(e) => setText(e.target.value)}
       />
+      <br />
+      <br />
 
       <button onClick={addNote}>
         Add Note
